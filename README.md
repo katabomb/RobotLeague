@@ -26,7 +26,7 @@
 
 ## 遊び方
 
-![こちら](https://katabomb.github.io/RobotLeague/) 　をブラウザで開いてください．インストールや専用サーバーは不要です．
+[こちら](https://katabomb.github.io/RobotLeague/) をブラウザで開いてください．インストールや専用サーバーは不要です．
 
 ### 1．最初のリーグを創設しよう
 
